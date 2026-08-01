@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+import { useState } from 'react';
 import { View, TextInput, Pressable, Text } from 'react-native';
 
 interface TaskFormProps {
